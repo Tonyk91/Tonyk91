@@ -13,10 +13,10 @@ radius before I think about the prompt.
 **[CallSift](https://github.com/Tonyk91/callsift)** — finding the 0.01 % of AI voice-agent calls that went wrong
 At a 0.01 % error rate the hard part is *finding* the failures, not fixing them: 65 bad calls in 650 000. Nineteen cheap signals per call rank them so that reviewing the top 2 % finds 64 % of failures — a 32× lift over random review. Includes a rulebook encoding Swedish debt-collection law and a barge-in model that catches breaches created by truncation. `Python · scikit-learn · CI-gated`
 
-**[ConnectAI](https://github.com/Tonyk91/connectai)** — a support agent that refuses rather than guesses · [live demo](https://tonyk91-connectai.hf.space)
+**[ConnectAI](https://github.com/Tonyk91/connectai)** — a support agent that refuses rather than guesses · [live demo](https://huggingface.co/spaces/tonyk91/connectai)
 Hybrid retrieval with reranking behind an evidence gate: it cites its source when it answers and escalates when it lacks grounds. Hit Rate@5 1.00, MRR 0.971, refusal-accuracy 1.00. `Python · Chroma + BM25 · Claude · FastAPI · Docker`
 
-**[TraceForge](https://github.com/Tonyk91/traceforge)** — access control inside the retriever · [live demo](https://tonyk91-traceforge.hf.space)
+**[TraceForge](https://github.com/Tonyk91/traceforge)** — access control inside the retriever · [live demo](https://huggingface.co/spaces/tonyk91/traceforge)
 Multi-step agent over MCP tools where clearance is enforced *before* ranking, with an evidence gate that abstains: zero leakage across classification boundaries in verification. `Python · MCP · hybrid RAG · Kubernetes`
 
 **[EvalOps](https://github.com/Tonyk91/evalops)** — the reliability layer that keeps a failure rate low
